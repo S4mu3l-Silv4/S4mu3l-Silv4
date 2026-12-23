@@ -17,8 +17,6 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="Logo do JavaScript" width="40" height="40"/>
   &nbsp&nbsp&nbsp&nbsp&nbsp
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Logo do Python" width="40" height="40"/>
-  &nbsp&nbsp&nbsp&nbsp&nbsp
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Logo do Python" width="40" height="40"/>
 </p>
 <br>
 
