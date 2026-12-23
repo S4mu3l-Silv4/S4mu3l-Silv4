@@ -6,10 +6,6 @@
 <br><br><br><br><br>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Logo do Git" width="40" height="40"/>
-  &nbsp&nbsp&nbsp&nbsp&nbsp
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="Logo do GitHub" width="40" height="40"/>
-  &nbsp&nbsp&nbsp&nbsp&nbsp
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="Logo do HTML" width="40" height="40"/>
   &nbsp&nbsp&nbsp&nbsp&nbsp
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="Logo do CSS" width="40" height="40"/>
@@ -17,6 +13,10 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="Logo do JavaScript" width="40" height="40"/>
   &nbsp&nbsp&nbsp&nbsp&nbsp
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Logo do Python" width="40" height="40"/>
+  &nbsp&nbsp&nbsp&nbsp&nbsp
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Logo do Git" width="40" height="40"/>
+  &nbsp&nbsp&nbsp&nbsp&nbsp
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="Logo do GitHub" width="40" height="40"/>
 </p>
 <br>
 
